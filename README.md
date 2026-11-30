@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -32,6 +33,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -56,6 +58,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
