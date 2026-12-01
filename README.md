@@ -51,6 +51,7 @@
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -78,10 +79,12 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
@@ -111,4 +114,24 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
