@@ -18,6 +18,7 @@
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -31,6 +32,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
@@ -44,6 +46,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
