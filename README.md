@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SUGAN-24/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
